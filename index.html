@@ -78,7 +78,77 @@
     <p>&copy; 2026 Woko Dan-Eleberi. Service Experience Architect &bull; Business Systems Analyst &bull; UI/UX Designer.</p>
   </footer>
 
+  <!-- Contact Modal -->
+  <div
+    id="contact-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contact-modal-title"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-neutral-900/80 backdrop-blur-sm"
+  >
+    <div class="bg-neutral-100 text-neutral-800 rounded-2xl border border-neutral-300 shadow-2xl max-w-md w-full p-6 sm:p-8 relative">
+      <button
+        type="button"
+        data-close-modal="contact-modal"
+        aria-label="Close contact dialog"
+        class="absolute top-4 right-4 p-2 rounded-lg text-neutral-600 hover:text-neutral-900 hover:bg-neutral-200 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
 
+      <h2 id="contact-modal-title" class="text-2xl font-bold text-neutral-900 mb-2">
+        Connect with Woko
+      </h2>
+      <p class="text-sm text-neutral-600 mb-6">
+        Reach out directly via email or connect on LinkedIn and YouTube.
+      </p>
+
+      <ul class="space-y-3">
+        <li>
+          <a
+            href="mailto:wdaneleberi@gmail.com"
+            class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
+          >
+            <div>
+              <span class="block text-xs font-semibold uppercase tracking-wider text-neutral-600">Email</span>
+              <span class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue">wdaneleberi@gmail.com</span>
+            </div>
+            <span class="text-tech-blue font-semibold" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
+          >
+            <div>
+              <span class="block text-xs font-semibold uppercase tracking-wider text-neutral-600">LinkedIn</span>
+              <span class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue">Professional Profile</span>
+            </div>
+            <span class="text-tech-blue font-semibold" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.youtube.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
+          >
+            <div>
+              <span class="block text-xs font-semibold uppercase tracking-wider text-neutral-600">YouTube</span>
+              <span class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue">Demos &amp; Walkthroughs</span>
+            </div>
+            <span class="text-tech-blue font-semibold" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
 
 
 
