@@ -8,6 +8,72 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="main.js"></script>
 </head>
-  <body></body>
+  <body class="min-h-screen bg-neutral-900 text-neutral-200 font-sans antialiased flex flex-col justify-between selection:bg-azure-blue selection:text-neutral-100">
+
+  <!-- Main Centered Profile & Circular Navigation -->
+  <main class="flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <section aria-labelledby="profile-heading" class="max-w-3xl w-full text-center flex flex-col items-center">
+
+      <!-- Circular Headshot -->
+      <div class="w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden bg-neutral-800 ring-4 ring-neutral-600/40 shadow-2xl mb-8">
+        <img
+          src="images/headshot.jpg"
+          alt="Portrait of Woko Dan-Eleberi, Service Experience Architect, Business Systems Analyst, and UI/UX Designer"
+          class="w-full h-full object-cover object-top"
+        />
+      </div>
+
+      <!-- Name & Role -->
+      <h1 id="profile-heading" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-azure-blue mb-3">
+        Woko Dan-Eleberi
+      </h1>
+      <p class="text-xs sm:text-sm font-semibold uppercase tracking-widest text-neutral-300/80 mb-6">
+        Service Experience Architect &bull; Business Systems Analyst &bull; UI/UX Designer
+      </p>
+
+      <!-- Bio -->
+      <p class="text-sm sm:text-base text-neutral-200/90 leading-relaxed max-w-2xl mb-12">
+        I'm an ITIL-certified ServiceNow Delivery Specialist and Business Systems Analyst with over a decade of enterprise experience turning complex business bottlenecks into automated digital workflows. I'm completing advanced studies in Digital Design and Human-Computer Interaction at North Island College, where I'm sharpening my skills in UI/UX principles to design products that prioritize usability and drive real user adoption.
+      </p>
+
+      <!-- Circular Navigation -->
+      <nav aria-label="Primary Navigation" class="w-full flex justify-center">
+        <ul class="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-5 sm:gap-7">
+          <li>
+            <a
+              href="resume.html"
+              class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-neutral-100 text-deep-navy font-bold uppercase tracking-wider text-xs sm:text-sm shadow-lg flex items-center justify-center text-center px-3 transition-all duration-300 ease-out hover:scale-110 hover:-translate-y-1.5 hover:bg-azure-blue hover:text-neutral-100 hover:ring-4 hover:ring-azure-blue/35 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-azure-blue motion-reduce:transition-none motion-reduce:hover:transform-none"
+            >
+              Resume
+            </a>
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-neutral-100 text-deep-navy font-bold uppercase tracking-wider text-xs sm:text-sm shadow-lg flex items-center justify-center text-center px-3 transition-all duration-300 ease-out hover:scale-110 hover:-translate-y-1.5 hover:bg-azure-blue hover:text-neutral-100 hover:ring-4 hover:ring-azure-blue/35 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-azure-blue motion-reduce:transition-none motion-reduce:hover:transform-none"
+            >
+              Projects
+            </a>
+          </li>
+          <li>
+            <button
+              type="button"
+              data-open-contact
+              aria-haspopup="dialog"
+              aria-controls="contact-modal"
+              class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-neutral-100 text-deep-navy font-bold uppercase tracking-wider text-xs sm:text-sm shadow-lg flex items-center justify-center text-center px-3 transition-all duration-300 ease-out hover:scale-110 hover:-translate-y-1.5 hover:bg-azure-blue hover:text-neutral-100 hover:ring-4 hover:ring-azure-blue/35 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-azure-blue motion-reduce:transition-none motion-reduce:hover:transform-none"
+            >
+              Contact
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+    </section>
+  </main>
+
+
+</body>
 </html>
