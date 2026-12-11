@@ -16,6 +16,7 @@
     />
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="tailwind.config.js"></script>
+    <script src="main.js" defer></script>
   </head>
   <body
     class="min-h-screen bg-neutral-900 font-sans text-neutral-200 antialiased selection:bg-azure-blue selection:text-neutral-100"
@@ -49,10 +50,13 @@
             class="text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
             >Projects</a
           >
-          <a
-            href="mailto:w.daneleberi@gmail.com"
+          <button
+            type="button"
+            data-open-contact
+            aria-haspopup="dialog"
+            aria-controls="contact-modal"
             class="rounded-lg bg-azure-blue px-4 py-2 text-xs font-bold uppercase tracking-wider text-neutral-100 transition-colors hover:bg-smart-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-100 sm:px-5"
-            >Contact</a
+            >Contact</button
           >
         </div>
       </nav>
@@ -333,5 +337,83 @@
         </a>
       </div>
     </footer>
+    <dialog
+      id="contact-modal"
+      aria-modal="true"
+      aria-labelledby="contact-modal-title"
+      class="fixed inset-0 m-auto max-h-[calc(100vh-2rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-neutral-300 bg-neutral-100 p-0 text-neutral-800 shadow-2xl backdrop:bg-neutral-900/80 backdrop:backdrop-blur-sm"
+    >
+      <div class="relative p-6 sm:p-8">
+        <button
+          type="button"
+          data-close-modal
+          aria-label="Close contact dialog"
+          autofocus
+          class="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-600 transition-colors hover:bg-neutral-200 hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+        <div class="grid gap-6 sm:grid-cols-[auto_1fr] sm:items-start">
+          <img
+            src="images/woko-dan-eleberi-portrait.jpg"
+            alt="Portrait of Woko Dan-Eleberi"
+            class="mx-auto h-24 w-24 rounded-full object-cover object-center ring-4 ring-neutral-300 sm:mx-0"
+          />
+          <div class="pr-10 sm:pr-12">
+            <h2
+              id="contact-modal-title"
+              class="text-2xl font-bold text-neutral-900 sm:text-3xl"
+            >
+              Let's Connect!
+            </h2>
+          </div>
+        </div>
+        <div class="mt-7 border-t border-neutral-300 pt-6">
+          <p class="text-sm text-neutral-600">
+            Get in touch by email or call me up.
+          </p>
+          <address class="mt-4 grid gap-3 not-italic sm:grid-cols-2">
+            <a
+              href="mailto:w.daneleberi@gmail.com"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Email</span
+              >
+              <span
+                class="mt-1 block break-all text-sm font-semibold text-neutral-900"
+                >w.daneleberi@gmail.com</span
+              >
+            </a>
+            <a
+              href="tel:+12502286086"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+            >
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Phone</span
+              >
+              <span class="mt-1 block text-sm font-semibold text-neutral-900"
+                >(250) 228-6086</span
+              >
+            </a>
+          </address>
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>

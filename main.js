@@ -4,12 +4,14 @@ if (!(contactDialog instanceof HTMLDialogElement)) {
   throw new Error("The contact dialog is missing from the page.");
 }
 
+function openContactDialog() {
+  if (!contactDialog.open) {
+    contactDialog.showModal();
+  }
+}
+
 document.querySelectorAll("[data-open-contact]").forEach((button) => {
-  button.addEventListener("click", () => {
-    if (!contactDialog.open) {
-      contactDialog.showModal();
-    }
-  });
+  button.addEventListener("click", openContactDialog);
 });
 
 contactDialog.querySelectorAll("[data-close-modal]").forEach((button) => {
