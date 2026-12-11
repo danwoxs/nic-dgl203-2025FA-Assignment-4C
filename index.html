@@ -15,7 +15,7 @@
     />
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="tailwind.config.js"></script>
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
   </head>
   <body
     class="min-h-screen bg-neutral-900 text-neutral-200 font-sans antialiased flex flex-col justify-between selection:bg-azure-blue selection:text-neutral-100"
@@ -146,21 +146,19 @@
     </footer>
 
     <!-- Contact Modal -->
-    <div
+    <dialog
       id="contact-modal"
-      role="dialog"
       aria-modal="true"
       aria-labelledby="contact-modal-title"
-      class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-neutral-900/80 backdrop-blur-sm"
+      class="fixed inset-0 m-auto max-h-[calc(100vh-2rem)] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-neutral-300 bg-neutral-100 p-0 text-neutral-800 shadow-2xl backdrop:bg-neutral-900/80 backdrop:backdrop-blur-sm"
     >
-      <div
-        class="bg-neutral-100 text-neutral-800 rounded-2xl border border-neutral-300 shadow-2xl max-w-md w-full p-6 sm:p-8 relative"
-      >
+      <div class="relative p-6 sm:p-8">
         <button
           type="button"
-          data-close-modal="contact-modal"
+          data-close-modal
           aria-label="Close contact dialog"
-          class="absolute top-4 right-4 p-2 rounded-lg text-neutral-600 hover:text-neutral-900 hover:bg-neutral-200 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
+          autofocus
+          class="absolute right-4 top-4 inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-600 transition-colors hover:bg-neutral-200 hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
         >
           <svg
             class="w-5 h-5"
@@ -178,83 +176,63 @@
           </svg>
         </button>
 
-        <h2
-          id="contact-modal-title"
-          class="text-2xl font-bold text-neutral-900 mb-2"
-        >
-          Connect with Woko
-        </h2>
-        <p class="text-sm text-neutral-600 mb-6">
-          Reach out directly via email or connect on LinkedIn and YouTube.
-        </p>
+        <div class="grid gap-6 sm:grid-cols-[auto_1fr] sm:items-start">
+          <img
+            src="images/woko-dan-eleberi-portrait.jpg"
+            alt="Portrait of Woko Dan-Eleberi"
+            class="mx-auto h-24 w-24 rounded-full object-cover object-center ring-4 ring-neutral-300 sm:mx-0"
+          />
+          <div class="pr-10 sm:pr-12">
+            <h2
+              id="contact-modal-title"
+              class="text-2xl font-bold text-neutral-900 sm:text-3xl"
+            >
+              Let's Connect!
+            </h2>
+            <!-- <p class="mt-3 text-sm leading-7 text-neutral-600">
+              I’m an ITIL-certified ServiceNow Delivery Specialist and Business
+              Systems Analyst with over a decade of experience turning complex
+              business challenges into digital workflows. I’m currently
+              studying Digital Design and Human-Computer Interaction at North
+              Island College, with a focus on usable, human-centered
+              experiences.
+            </p> -->
+          </div>
+        </div>
 
-        <ul class="space-y-3">
-          <li>
+        <div class="mt-7 border-t border-neutral-300 pt-6">
+          <p class="text-sm text-neutral-600">
+            Get in touch by email or call me up.
+          </p>
+          <address class="mt-4 grid gap-3 not-italic sm:grid-cols-2">
             <a
               href="mailto:w.daneleberi@gmail.com"
-              class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
             >
-              <div>
-                <span
-                  class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
-                  >Email</span
-                >
-                <span
-                  class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue"
-                  >wdaneleberi@gmail.com</span
-                >
-              </div>
-              <span class="text-tech-blue font-semibold" aria-hidden="true"
-                >&rarr;</span
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Email</span
+              >
+              <span
+                class="mt-1 block break-all text-sm font-semibold text-neutral-900"
+                >w.daneleberi@gmail.com</span
               >
             </a>
-          </li>
-          <li>
             <a
-              href="https://www.linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
+              href="tel:+12502286086"
+              class="rounded-xl border border-neutral-300 bg-neutral-200 p-4 transition-colors hover:border-tech-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tech-blue"
             >
-              <div>
-                <span
-                  class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
-                  >LinkedIn</span
-                >
-                <span
-                  class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue"
-                  >Professional Profile</span
-                >
-              </div>
-              <span class="text-tech-blue font-semibold" aria-hidden="true"
-                >&rarr;</span
+              <span
+                class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
+                >Phone</span
+              >
+              <span class="mt-1 block text-sm font-semibold text-neutral-900"
+                >(250) 228-6086</span
               >
             </a>
-          </li>
-          <li>
-            <a
-              href="https://www.youtube.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="flex items-center justify-between p-4 rounded-xl border border-neutral-300 bg-neutral-200 hover:border-tech-blue transition-colors group"
-            >
-              <div>
-                <span
-                  class="block text-xs font-semibold uppercase tracking-wider text-neutral-600"
-                  >YouTube</span
-                >
-                <span
-                  class="text-sm sm:text-base font-semibold text-neutral-900 group-hover:text-tech-blue"
-                  >Demos &amp; Walkthroughs</span
-                >
-              </div>
-              <span class="text-tech-blue font-semibold" aria-hidden="true"
-                >&rarr;</span
-              >
-            </a>
-          </li>
-        </ul>
+          </address>
+        </div>
       </div>
-    </div>
+    </dialog>
   </body>
 </html>
