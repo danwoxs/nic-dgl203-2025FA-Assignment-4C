@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SVG animations by Woko Dan-Eleberi."
+    />
+    <title>SVG Animations — Woko Dan-Eleberi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <style>
+      .truck-stage {
+        --truck-overlay-color: oklch(0.59202 0.19877 255.82);
+        --truck-overlay-duration: 2.2s;
+
+        position: relative;
+        isolation: isolate;
+        inline-size: min(100%, 40rem);
+        aspect-ratio: 4 / 3;
+      }
+
+      .truck-stage .truck-asset {
+        position: relative;
+        z-index: 1;
+        inline-size: 100%;
+        block-size: 100%;
+        object-fit: contain;
+      }
+
+      .truck-overlay {
+        position: absolute;
+        z-index: 2;
+        inset: 0;
+        inline-size: 100%;
+        block-size: 100%;
+        overflow: visible;
+        pointer-events: none;
+      }
+
+      .truck-overlay__streak {
+        fill: none;
+        stroke: var(--truck-overlay-color);
+        stroke-linecap: round;
+        stroke-width: 4;
+        opacity: 0;
+        animation: truck-overlay-travel var(--truck-overlay-duration) ease-out
+          infinite;
+      }
+
+      .truck-overlay__streak:nth-of-type(2) {
+        animation-delay: 350ms;
+      }
+
+      .truck-overlay__streak:nth-of-type(3) {
+        animation-delay: 700ms;
+      }
+
+      @keyframes truck-overlay-travel {
+        0% {
+          opacity: 0;
+          transform: translateX(1rem);
+        }
+
+        25% {
+          opacity: 0.75;
+        }
+
+        100% {
+          opacity: 0;
+          transform: translateX(-1.5rem);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .truck-overlay__streak {
+          animation: none;
+          opacity: 0.35;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="min-h-screen bg-neutral-900 font-sans text-neutral-200 antialiased selection:bg-azure-blue selection:text-neutral-100"
+  >
+    <header class="border-b border-neutral-800 bg-neutral-900">
+      <nav
+        aria-label="Primary navigation"
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-8"
+      >
+        <a
+          href="index.html"
+          class="text-lg font-extrabold tracking-tight text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+          aria-label="Woko Dan-Eleberi home"
+        >
+          W<span class="text-azure-blue">.</span>D
+        </a>
+        <div class="flex items-center gap-5 text-sm font-semibold sm:gap-8">
+          <a
+            href="index.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Home</a
+          >
+          <a
+            href="resume.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Resume</a
+          >
+          <a
+            href="projects.html"
+            class="text-neutral-300 transition-colors hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+            >Projects</a
+          >
+          <a
+            href="mailto:w.daneleberi@gmail.com"
+            class="rounded-lg bg-azure-blue px-4 py-2 text-xs font-bold uppercase tracking-wider text-neutral-100 transition-colors hover:bg-smart-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-100 sm:px-5"
+            >Contact</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+      <header class="mb-10 border-b border-neutral-800 pb-8">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-azure-blue">
+          Woko Dan-Eleberi
+        </p>
+        <h1
+          class="mt-3 text-4xl font-extrabold tracking-tight text-neutral-100 sm:text-5xl"
+        >
+          SVG Animations
+        </h1>
+      </header>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7 lg:col-span-2"
+          aria-labelledby="svg-project-title"
+        >
+          <div
+            class="grid items-center gap-5 lg:grid-cols-[0.7fr_1.3fr] lg:gap-8"
+          >
+            <div>
+              <h2
+                id="svg-project-title"
+                class="mt-2 text-2xl font-extrabold text-neutral-100 sm:text-3xl"
+              >
+                SVG Animation
+              </h2>
+              <p class="mt-3 text-sm leading-7 text-neutral-300">
+                The truck’s outline cycles as its wheels spin with animated
+                wind streaks trail behind it.
+              </p>
+            </div>
+            <div
+              class="grid place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-3 sm:p-5"
+            >
+              <div class="truck-stage">
+                <img
+                  class="truck-asset"
+                  src="images/Truck.svg"
+                  alt="A blue delivery truck with three wheels, a cab window, and a glowing headlight"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <svg
+                  class="truck-overlay"
+                  viewBox="0 0 600 450"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path class="truck-overlay__streak" d="M 22 188 H 84" />
+                  <path class="truck-overlay__streak" d="M 8 207 H 76" />
+                  <path class="truck-overlay__streak" d="M 30 226 H 88" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7"
+          aria-labelledby="artwork-project-title"
+        >
+          <h2
+            id="artwork-project-title"
+            class="text-2xl font-extrabold text-neutral-100"
+          >
+            Character in Motion
+          </h2>
+          <p class="mt-3 text-sm leading-7 text-neutral-300">
+            The artwork animates on its own paths: its star draws in, its
+            flourishes sway, and its eyes blink.
+          </p>
+          <div
+            class="mt-5 grid min-h-64 place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-4 sm:p-6"
+          >
+            <img
+              class="artwork-asset block h-auto w-full max-w-[40rem]"
+              src="images/artwork.svg"
+              alt="A hand-drawn cartoon character with a star badge, expressive eyes, and a wide smile"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <section
+          class="rounded-2xl border border-neutral-700 bg-neutral-800/50 p-5 sm:p-7"
+          aria-labelledby="book-project-title"
+        >
+          <h2
+            id="book-project-title"
+            class="text-2xl font-extrabold text-neutral-100"
+          >
+            Ink in Motion
+          </h2>
+          <p class="mt-3 text-sm leading-7 text-neutral-300">
+            Hover over the book to trace its outline and lift its pages; the
+            animation pauses when you move away.
+          </p>
+          <div
+            class="mt-5 grid min-h-64 place-items-center overflow-hidden rounded-xl border border-neutral-700 bg-neutral-100 p-4 sm:p-6"
+          >
+            <object
+              class="book-asset block h-auto w-full max-w-[40rem]"
+              data="images/Book.svg"
+              type="image/svg+xml"
+              role="img"
+              aria-label="Open book with a quill resting diagonally across its pages. Hover to animate."
+            >
+              An open book with a quill resting diagonally across its pages.
+            </object>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer
+      class="border-t border-neutral-800 px-4 py-6 text-center text-xs text-neutral-400"
+    >
+      <p>
+        &copy; 2026 by Woko Dan-Eleberi |
+        <a
+          href="mailto:w.daneleberi@gmail.com"
+          class="underline decoration-neutral-700 underline-offset-4 hover:text-azure-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+          >w.daneleberi@gmail.com</a
+        >
+      </p>
+      <div class="mt-3 flex justify-center gap-5">
+        <a
+          href="https://www.youtube.com/@WokoDan"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-youtube.png"
+            alt="My YouTube channel"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+        <a
+          href="https://www.linkedin.com/in/woko-dan-eleberi/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
+        >
+          <img
+            src="images/icon-logo-linkedin.png"
+            alt="My LinkedIn profile"
+            class="h-6 w-6"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
