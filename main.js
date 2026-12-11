@@ -1,46 +1,29 @@
-<script>
-    (function () {
-        let lastFocused = null;
-    let activeModal = null;
+const contactDialog = document.getElementById("contact-modal");
 
-    function openModal(modalId) {
-        const modal = document.getElementById(modalId);
-    if (!modal) return;
-    lastFocused = document.activeElement;
-    activeModal = modal;
-    modal.classList.remove('hidden');
-    const closeBtn = modal.querySelector('[data-close-modal]');
-    if (closeBtn) closeBtn.focus();
-      }
+if (!(contactDialog instanceof HTMLDialogElement)) {
+  throw new Error("The contact dialog is missing from the page.");
+}
 
-    function closeModal() {
-        if (!activeModal) return;
-    activeModal.classList.add('hidden');
-    activeModal = null;
-    if (lastFocused) lastFocused.focus();
-      }
+document.querySelectorAll("[data-open-contact]").forEach((button) => {
+  button.addEventListener("click", () => {
+    if (!contactDialog.open) {
+      contactDialog.showModal();
+    }
+  });
+});
 
+contactDialog.querySelectorAll("[data-close-modal]").forEach((button) => {
+  button.addEventListener("click", () => contactDialog.close());
+});
 
-      document.querySelectorAll('[data-open-contact]').forEach((btn) => {
-        btn.addEventListener('click', () => openModal('contact-modal'));
-      });
+contactDialog.addEventListener("click", (event) => {
+  if (event.target === contactDialog) {
+    contactDialog.close();
+  }
+});
 
-      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
-        btn.addEventListener('click', closeModal);
-      });
-
-      ['contact-modal'].forEach((id) => {
-        const modal = document.getElementById(id);
-    if (modal) {
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
-        });
-        }
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && activeModal) closeModal();
-      });
-    })();
-
-</script>
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && contactDialog.open) {
+    contactDialog.close();
+  }
+});
