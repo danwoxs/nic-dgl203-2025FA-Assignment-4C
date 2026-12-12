@@ -17,77 +17,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="tailwind.config.js"></script>
     <script src="main.js" defer></script>
-    <style>
-      .truck-stage {
-        --truck-overlay-color: oklch(0.59202 0.19877 255.82);
-        --truck-overlay-duration: 2.2s;
-
-        position: relative;
-        isolation: isolate;
-        inline-size: min(100%, 40rem);
-        aspect-ratio: 4 / 3;
-      }
-
-      .truck-stage .truck-asset {
-        position: relative;
-        z-index: 1;
-        inline-size: 100%;
-        block-size: 100%;
-        object-fit: contain;
-      }
-
-      .truck-overlay {
-        position: absolute;
-        z-index: 2;
-        inset: 0;
-        inline-size: 100%;
-        block-size: 100%;
-        overflow: visible;
-        pointer-events: none;
-      }
-
-      .truck-overlay__streak {
-        fill: none;
-        stroke: var(--truck-overlay-color);
-        stroke-linecap: round;
-        stroke-width: 4;
-        opacity: 0;
-        animation: truck-overlay-travel var(--truck-overlay-duration) ease-out
-          infinite;
-      }
-
-      .truck-overlay__streak:nth-of-type(2) {
-        animation-delay: 350ms;
-      }
-
-      .truck-overlay__streak:nth-of-type(3) {
-        animation-delay: 700ms;
-      }
-
-      @keyframes truck-overlay-travel {
-        0% {
-          opacity: 0;
-          transform: translateX(1rem);
-        }
-
-        25% {
-          opacity: 0.75;
-        }
-
-        100% {
-          opacity: 0;
-          transform: translateX(-1.5rem);
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .truck-overlay__streak {
-          animation: none;
-          opacity: 0.35;
-          transform: none;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="svg-animation.css" />
   </head>
   <body
     class="min-h-screen bg-neutral-900 font-sans text-neutral-200 antialiased selection:bg-azure-blue selection:text-neutral-100"
@@ -102,7 +32,7 @@
           class="text-lg font-extrabold tracking-tight text-neutral-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azure-blue"
           aria-label="Woko Dan-Eleberi home"
         >
-          W<span class="text-azure-blue">.</span>D
+          WDE<span class="text-azure-blue">.</span>
         </a>
         <div class="flex items-center gap-5 text-sm font-semibold sm:gap-8">
           <a
