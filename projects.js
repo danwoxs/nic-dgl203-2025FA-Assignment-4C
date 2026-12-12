@@ -22,7 +22,7 @@ document.querySelectorAll("[data-flip-card]").forEach((card) => {
     back.inert = !flipped;
     front.setAttribute("aria-hidden", String(flipped));
     back.setAttribute("aria-hidden", String(!flipped));
-    toggle.textContent = flipped ? "Show image" : "Inspect details";
+    toggle.textContent = flipped ? "Show image" : "Show details";
   }
 
   card.addEventListener("pointerenter", (event) => {
