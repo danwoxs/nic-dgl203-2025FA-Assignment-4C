@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Woko Dan-Eleberi - Service Experience Architect, Business Systems Analyst, and UI/UX Designer." />
+  <title>Woko Dan-Eleberi | Prototype A</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "neutral-100": "oklch(1.00 0.000 255)",
+            "neutral-200": "oklch(0.98 0.009 255)",
+            "neutral-300": "oklch(0.92 0.018 255)",
+            "neutral-600": "oklch(0.54 0.035 255)",
+            "neutral-800": "oklch(0.28 0.032 255)",
+            "neutral-900": "oklch(0.18 0.028 255)",
+            "deep-navy": "oklch(0.246 0.106 257.6)",
+            "oxford-navy": "oklch(0.297 0.128 258.9)",
+            "regal-navy": "oklch(0.344 0.147 257.9)",
+            "tech-blue": "oklch(0.473 0.180 256.4)",
+            "smart-blue": "oklch(0.514 0.191 256.4)",
+            "azure-blue": "oklch(0.589 0.211 256.8)"
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-neutral-100 font-sans text-neutral-800 antialiased">
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 border-b border-neutral-300/80 bg-neutral-100/95 backdrop-blur">
+    <nav class="mx-auto flex min-h-16 max-w-7xl items-center justify-between px-5 md:px-8" aria-label="Primary navigation">
+      <a href="prototype-a.html" class="text-lg font-extrabold tracking-tight text-deep-navy" aria-label="Woko Dan-Eleberi home">WDE.</a>
+      <button id="menuButtonA" type="button" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-neutral-300 text-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-smart-blue md:hidden" aria-expanded="false" aria-controls="menuA" aria-label="Open navigation menu">
+        <span class="text-xl" aria-hidden="true">≡</span>
+      </button>
+      <ul id="menuA" class="absolute left-5 right-5 top-16 hidden flex-col rounded-xl border border-neutral-300 bg-neutral-100 p-3 shadow-xl md:static md:flex md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+        <li><a class="block rounded-lg px-3 py-3 font-semibold text-deep-navy hover:text-smart-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-smart-blue md:py-2" href="prototype-a.html" aria-current="page">Home</a></li>
+        <li><a class="block rounded-lg px-3 py-3 font-semibold text-neutral-600 hover:text-smart-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-smart-blue md:py-2" href="resume.html">Resume</a></li>
+        <li><a class="block rounded-lg px-3 py-3 font-semibold text-neutral-600 hover:text-smart-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-smart-blue md:py-2" href="projects.html">Projects</a></li>
+        <li><button type="button" data-open-contact class="min-h-11 w-full rounded-lg bg-deep-navy px-5 py-2.5 font-semibold text-white transition hover:bg-regal-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-smart-blue md:w-auto">Contact</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 md:px-8 md:py-16 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16 lg:py-20">
+      <div>
+        <p class="mb-5 inline-flex rounded-full border border-azure-blue/30 bg-neutral-200 px-4 py-2 text-sm font-bold uppercase tracking-[0.16em] text-regal-navy">Service. Systems. Experience.</p>
+        <h1 class="max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight text-neutral-900 sm:text-5xl lg:text-6xl">Woko Dan-Eleberi</h1>
+        <p class="mt-5 max-w-2xl text-xl font-semibold leading-8 text-regal-navy md:text-2xl">Service Experience Architect · Business Systems Analyst · UI/UX Designer</p>
+        <p class="mt-6 max-w-2xl text-base leading-7 text-neutral-600 md:text-lg">I turn complex enterprise bottlenecks into automated, human-centered digital workflows—combining ITIL governance, ServiceNow delivery, and applied UX.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="projects.html" class="inline-flex min-h-12 items-center justify-center rounded-lg bg-deep-navy px-6 py-3 font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-regal-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-smart-blue">View selected work</a>
+          <a href="resume.html" class="inline-flex min-h-12 items-center justify-center rounded-lg border border-neutral-300 bg-white px-6 py-3 font-bold text-deep-navy transition hover:border-smart-blue hover:text-smart-blue focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-smart-blue">Explore experience</a>
+        </div>
+      </div>
+      <figure class="relative mx-auto w-full max-w-md lg:max-w-lg">
+        <div class="absolute -inset-4 rounded-[2rem] bg-neutral-200"></div>
+        <img class="relative aspect-[4/5] w-full rounded-[1.5rem] object-cover object-top shadow-xl" src="images/profile-picture-optimized.jpg" alt="Portrait of Woko Dan-Eleberi" />
+      </figure>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="border-y border-neutral-300 bg-neutral-200" aria-labelledby="pillars-heading">
+      <div class="mx-auto max-w-7xl px-5 py-12 md:px-8">
+        <div class="mb-8 max-w-2xl">
+          <p class="text-sm font-bold uppercase tracking-[0.16em] text-smart-blue">Core capabilities</p>
+          <h2 id="pillars-heading" class="mt-2 text-3xl font-extrabold tracking-tight text-neutral-900">From operational friction to measurable adoption</h2>
+        </div>
+        <div class="grid gap-px overflow-hidden rounded-2xl border border-neutral-300 bg-neutral-300 md:grid-cols-3">
+          <article class="bg-neutral-100 p-6 md:p-8">
+            <p class="text-sm font-extrabold text-azure-blue">01</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">Technical Execution &amp; Low-Code Innovation</h3>
+            <p class="mt-3 leading-7 text-neutral-600">ServiceNow App Engine, Service Portal, AI Agents, database views, scripting, and scoped application delivery.</p>
+          </article>
+          <article class="bg-neutral-100 p-6 md:p-8">
+            <p class="text-sm font-extrabold text-azure-blue">02</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">Process Governance &amp; Business Analysis</h3>
+            <p class="mt-3 leading-7 text-neutral-600">ITIL process ownership, stakeholder alignment, requirements, UAT, release readiness, and production validation.</p>
+          </article>
+          <article class="bg-neutral-100 p-6 md:p-8">
+            <p class="text-sm font-extrabold text-azure-blue">03</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">Data-Driven Continuous Improvement</h3>
+            <p class="mt-3 leading-7 text-neutral-600">Performance Analytics, Power BI, CMDB governance, HCI research, prototyping, and adoption-focused design.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-20" aria-labelledby="projects-heading">
+      <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[0.16em] text-smart-blue">Selected work</p>
+          <h2 id="projects-heading" class="mt-2 text-3xl font-extrabold tracking-tight text-neutral-900 md:text-4xl">Featured projects</h2>
+        </div>
+        <a href="projects.html" class="font-bold text-regal-navy underline decoration-azure-blue/50 underline-offset-4 hover:text-smart-blue">View all projects <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <article class="group overflow-hidden rounded-2xl border border-neutral-300 bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <img class="aspect-[3/2] w-full object-cover transition duration-300 group-hover:scale-[1.02]" src="images/Impact_In_Motion_3to2.jpg" alt="Impact in Motion platform interface" />
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-[0.14em] text-smart-blue">ServiceNow · Automation</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">Impact in Motion</h3>
+            <p class="mt-3 leading-7 text-neutral-600">Automated arrival-kit matching, fulfillment, and impact tracking for agencies and non-profits.</p>
+          </div>
+        </article>
+        <article class="group overflow-hidden rounded-2xl border border-neutral-300 bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <img class="aspect-[3/2] w-full object-cover transition duration-300 group-hover:scale-[1.02]" src="images/Together_In_Tech_1to1.jpg" alt="TogetherInTech inclusive mentoring app prototype" />
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-[0.14em] text-smart-blue">Product Design · Inclusion</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">TogetherInTech</h3>
+            <p class="mt-3 leading-7 text-neutral-600">An inclusive mentoring experience for underrepresented technology professionals.</p>
+          </div>
+        </article>
+        <article class="group overflow-hidden rounded-2xl border border-neutral-300 bg-white transition hover:-translate-y-1 hover:shadow-xl">
+          <img class="aspect-[3/2] w-full object-cover transition duration-300 group-hover:scale-[1.02]" src="images/Mars_Rescue_3to2.jpg" alt="Mars Wildlife Rescue responsive website redesign" />
+          <div class="p-6">
+            <p class="text-xs font-bold uppercase tracking-[0.14em] text-smart-blue">UI/UX · Front-end</p>
+            <h3 class="mt-3 text-xl font-bold text-neutral-900">MARS Wildlife Rescue</h3>
+            <p class="mt-3 leading-7 text-neutral-600">A responsive redesign balancing emergency resources with education and community engagement.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="bg-deep-navy text-white" aria-labelledby="contact-heading">
+      <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-5 py-12 md:flex-row md:items-center md:px-8">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-[0.16em] text-azure-blue">Start a conversation</p>
+          <h2 id="contact-heading" class="mt-2 text-3xl font-extrabold">Have a complex workflow to improve?</h2>
+        </div>
+        <button type="button" data-open-contact class="min-h-12 rounded-lg bg-white px-6 py-3 font-bold text-deep-navy transition hover:-translate-y-0.5 hover:bg-neutral-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azure-blue">Get in touch</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-neutral-300 bg-neutral-100">
+    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-8 text-sm md:flex-row md:items-center md:justify-between md:px-8">
+      <p>© 2026 Woko Dan-Eleberi</p>
+      <div class="flex gap-5">
+        <a class="font-semibold text-regal-navy hover:text-smart-blue" href="mailto:wdaneleberi@gmail.com">Email</a>
+        <a class="font-semibold text-regal-navy hover:text-smart-blue" href="https://www.linkedin.com/in/woko-dan-eleberi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="font-semibold text-regal-navy hover:text-smart-blue" href="https://www.youtube.com/@WokoDan" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Contact Modal -->
+  <section id="contactModalA" class="fixed inset-0 z-50 hidden items-center justify-center bg-deep-navy/70 p-5" role="dialog" aria-modal="true" aria-labelledby="contactModalTitleA">
+    <div class="relative max-h-[calc(100vh-2.5rem)] w-full max-w-lg overflow-y-auto rounded-2xl bg-neutral-100 p-6 shadow-2xl md:p-8">
+      <button type="button" data-close-contact class="absolute right-4 top-4 inline-flex min-h-11 min-w-11 items-center justify-center rounded-full border border-neutral-300 text-xl text-deep-navy hover:bg-neutral-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-smart-blue" aria-label="Close contact dialog">×</button>
+      <p class="text-sm font-bold uppercase tracking-[0.16em] text-smart-blue">Contact</p>
+      <h2 id="contactModalTitleA" class="mt-2 pr-12 text-3xl font-extrabold text-neutral-900">Let’s connect</h2>
+      <p class="mt-4 leading-7 text-neutral-600">Email me to discuss service design, business systems, ServiceNow delivery, or product opportunities.</p>
+      <address class="mt-6 not-italic">
+        <a class="flex min-h-12 items-center rounded-lg bg-deep-navy px-5 font-bold text-white hover:bg-regal-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-smart-blue" href="mailto:wdaneleberi@gmail.com">wdaneleberi@gmail.com</a>
+      </address>
+      <div class="mt-5 flex flex-wrap gap-5">
+        <a class="font-bold text-regal-navy underline underline-offset-4 hover:text-smart-blue" href="https://www.linkedin.com/in/woko-dan-eleberi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="font-bold text-regal-navy underline underline-offset-4 hover:text-smart-blue" href="https://www.youtube.com/@WokoDan" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const menuButtonA = document.getElementById("menuButtonA");
+    const menuA = document.getElementById("menuA");
+    menuButtonA.addEventListener("click", () => {
+      const isOpen = menuButtonA.getAttribute("aria-expanded") === "true";
+      menuButtonA.setAttribute("aria-expanded", String(!isOpen));
+      menuA.classList.toggle("hidden", isOpen);
+      menuA.classList.toggle("flex", !isOpen);
+    });
+
+    const modalA = document.getElementById("contactModalA");
+    const openContactA = document.querySelectorAll("[data-open-contact]");
+    const closeContactA = document.querySelector("[data-close-contact]");
+    openContactA.forEach((button) => button.addEventListener("click", () => {
+      modalA.classList.remove("hidden");
+      modalA.classList.add("flex");
+      closeContactA.focus();
+    }));
+    closeContactA.addEventListener("click", () => {
+      modalA.classList.add("hidden");
+      modalA.classList.remove("flex");
+      openContactA[0].focus();
+    });
+    modalA.addEventListener("click", (event) => {
+      if (event.target === modalA) closeContactA.click();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modalA.classList.contains("hidden")) closeContactA.click();
+    });
+  </script>
+</body>
+</html>
